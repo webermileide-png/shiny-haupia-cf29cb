@@ -22,7 +22,6 @@ import {
   X,
   Send,
   Search,
-  Filter,
   Download,
   Save
 } from 'lucide-react';
