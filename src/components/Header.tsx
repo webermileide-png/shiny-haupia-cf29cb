@@ -206,6 +206,22 @@ export default function Header() {
                   >
                     Dashboard
                   </Link>
+                  <Link
+                    to="/profile"
+                    className="px-4 py-3 text-base font-medium text-white hover:bg-[#3D3D3D]/50 rounded-lg"
+                    onClick={() => setMobileMenuOpen(false)}
+                  >
+                    Profile
+                  </Link>
+                  {isAdmin && (
+                    <Link
+                      to="/admin"
+                      className="px-4 py-3 text-base font-medium text-[#FF9F0D] hover:bg-[#FF9F0D]/10 rounded-lg"
+                      onClick={() => setMobileMenuOpen(false)}
+                    >
+                      Admin Panel
+                    </Link>
+                  )}
                   <button
                     onClick={() => {
                       handleLogout();
